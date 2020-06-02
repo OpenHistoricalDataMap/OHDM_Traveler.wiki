@@ -90,7 +90,7 @@ gradlew run --args="-r [path to ohdm_parameter.csv]"
 
 host | port | username | password | dbname | schema
 -----|------|----------|----------|--------|--------
-host IP | port number | username | password if required | name of the DB | name of scheme where results will be saved ([Deployment 2.](#deployment-2-with-rest-server))
+host IP | port number | username | password if required | name of the DB | name of scheme where results will be saved ([Deployment Point 2.](#deployment-2-with-rest-server))
 
 ### Example:
 
